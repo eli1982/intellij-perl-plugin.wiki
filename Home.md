@@ -21,6 +21,3 @@
 * language - File related to the language like parser,lexer,etc...
 * psi - all the basic psi interfaces and implementations
 * resources.icons - all the icons
-
-## Main Files
-* TODO
