@@ -22,7 +22,7 @@
 * psi - all the basic psi interfaces and implementations
 * resources.icons - all the icons
 
-## Usage:
+## Usage
 1. compile and install the plugin's jar / run the project as sdk version
 2. create a new perl project (optional)
 3. select the sources folder (make sure to set it in project structure - so the folder will become blue)
