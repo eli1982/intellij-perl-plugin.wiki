@@ -37,6 +37,7 @@
 ## What's on the agenda
 * performance improvements
 * add support for webstorm
+* create BNF for perl
 * better handling of updating cache while editing files
 * support references which will allow:
     -ctrl click imports
