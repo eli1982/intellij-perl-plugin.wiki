@@ -1,9 +1,9 @@
 # Intellij Perl Plugin
 ## Legend
-[Features](#features)
-[Project Structure](#project-structure)
-[Usage](#usage)
-[What's on the agenda](#whats-on-the-agenda)
+1. [Features](#features)
+2. [Project Structure](#project-structure)
+3. [Usage](#usage)
+4. [What's on the agenda](#whats-on-the-agenda)
 
 ## Features
 * perl project/module creation
