@@ -1,6 +1,10 @@
 # Intellij Perl Plugin
 ## Legend
+[Features](#features)
+[Project Structure](#project-structure)
+[Usage](#usage)
 [What's on the agenda](#whats-on-the-agenda)
+
 ## Features
 * perl project/module creation
 * support for .pm and .pl files (with the famous camel icon)
