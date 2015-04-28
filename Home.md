@@ -11,6 +11,7 @@
 * row icons (gutter/annotation icon) like packages that allows you to access to the package's file in a single click.
 * search by package name with CTRL+N
 * search by perl relevant files with CTRL+SHIFT+N
+
 ## packages
 * actions - contains Intellij's actions
 * bo - contains the base elements that we detect and interact like packages,subs,imports,arguments,etc...
@@ -20,4 +21,6 @@
 * language - File related to the language like parser,lexer,etc...
 * psi - all the basic psi interfaces and implementations
 * resources.icons - all the icons
+
 ## Main Files
+* TODO
