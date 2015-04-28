@@ -18,7 +18,7 @@
 * search by package name with CTRL+N
 * search by perl relevant files with CTRL+SHIFT+N
 
-## packages
+## Project Structure
 * actions - contains Intellij's actions
 * bo - contains the base elements that we detect and interact like packages,subs,imports,arguments,etc...
 * components - basic components that are defined in the plugin.xml
@@ -35,7 +35,7 @@
 4. press CTRL+SHIFT+G after the indexing has finished (if your source folder was already selected on startup you can skip this step)
 
 ## What's on the agenda
-* performance improvments
+* performance improvements
 * better handling of updating cache while editing files
 * support references which will allow:
     -ctrl click imports
