@@ -5,10 +5,19 @@
 * syntax highlighting
 * OO autocompletion for packages, with the `->` symbol you access all the subroutines (including inherited subroutines from parent packages)
 * subroutines autocompletion with arguments (for subs with the `my ($arg1,$arg2,$arg3) = @_;` pattern )
+* if a subroutine has the argument $self or $class or $proto it will be hidden under the assumption that this sub is meant for an instance call
 * autocompletion of packages names
 * autocompletion of attributes like: scalars,arrays and hashes.(scoping isn't supported yet)
 * row icons (gutter/annotation icon) like packages that allows you to access to the package's file in a single click.
 * search by package name with CTRL+N
 * search by perl relevant files with CTRL+SHIFT+N
 ## packages
+* actions - contains Intellij's actions
+* bo - contains the base elements that we detect and interact like packages,subs,imports,arguments,etc...
+* components - basic components that are defined in the plugin.xml
+* extensions - all the extensions (language features) that are defined in the plugin.xml
+* filters - for now just the file filter
+* language - File related to the language like parser,lexer,etc...
+* psi - all the basic psi interfaces and implementations
+* resources.icons - all the icons
 ## Main Files
