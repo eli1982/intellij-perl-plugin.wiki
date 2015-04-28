@@ -21,3 +21,9 @@
 * language - File related to the language like parser,lexer,etc...
 * psi - all the basic psi interfaces and implementations
 * resources.icons - all the icons
+
+## Usage:
+1. compile and install the plugin's jar / run the project as sdk version
+2. create a new perl project (optional)
+3. select the sources folder (make sure to set it in project structure - so the folder will become blue)
+4. press CTRL+SHIFT+G after the indexing has finished (if your source folder was already selected on startup you can skip this step)
