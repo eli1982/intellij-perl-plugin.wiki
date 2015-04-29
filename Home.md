@@ -40,9 +40,9 @@
 * create BNF for perl
 * better handling of updating cache while editing files
 * support references which will allow:
-    -ctrl click imports
-    -add formatting support
-    -add scoping blocks (for subs,variables etc...)
-    -support refactoring
-    -support go to definition
+    * ctrl click imports
+    * add formatting support
+    * add scoping blocks (for subs,variables etc...)
+    * support refactoring
+    * support go to definition
 * allow to run and debug perl scripts
