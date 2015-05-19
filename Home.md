@@ -7,6 +7,7 @@
 
 ## Features
 * perl project/module creation
+* perl sdk selection support
 * support for .pm and .pl files (with the famous camel icon)
 * syntax highlighting
 * OO autocompletion for packages, with the `->` symbol you access all the subroutines (including inherited subroutines from parent packages)
