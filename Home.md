@@ -47,4 +47,4 @@
     * add scoping blocks (for subs,variables etc...)
     * support refactoring
     * support go to definition
-* allow to run and debug perl scripts
+* allow to debug perl scripts
