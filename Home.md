@@ -18,6 +18,7 @@
 * row icons (gutter/annotation icon) like packages that allows you to access to the package's file in a single click.
 * search by package name with CTRL+N
 * search by perl relevant files with CTRL+SHIFT+N
+* ability to run perl scripts (.pl files) from context menu and run configuration menus
 
 ## Project Structure
 * actions - contains Intellij's actions
