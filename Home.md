@@ -35,6 +35,7 @@
 2. create a new perl project (optional)
 3. select the sources folder (make sure to set it in project structure - so the folder will become blue)
 4. press CTRL+SHIFT+G after the indexing has finished (if your source folder was already selected on startup you can skip this step)
+5. if you can create a perl project don't see perl icon next to .pl and .pm files: you need to configure the perl file types in  Settings | File Types.
 
 ## What's on the agenda
 * performance improvements
